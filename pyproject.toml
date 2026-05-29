@@ -1,0 +1,9 @@
+[project]
+name = "dzhjiuyang"
+version = "0.1.0"
+description = "Dazhihui concept capital selection and backtesting tools"
+requires-python = ">=3.11"
+dependencies = ["openpyxl>=3.1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

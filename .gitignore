@@ -1,0 +1,25 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environment
+v/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Config with secrets
+config/tushare.toml
+
+# Generated outputs
+reports/
+*.log
+
+# OS
+Thumbs.db
+CACHEDIR.TAG
